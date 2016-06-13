@@ -4,7 +4,7 @@ Bienvenue sur le wiki de `relire` !
 
 * http://www.reseaucerta.org/bts-sio-m%C3%A9thodes-et-techniques-informatiques
 
-## SI1
+## [[SI1]]
 
 ## SISR12
 
