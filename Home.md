@@ -10,6 +10,8 @@ Bienvenue sur le wiki de `relire` !
 
 ## SISR345
 
-## Déontologie 
+## Déontologie
 
 * https://www.april.org/
+
+## Glossaire
