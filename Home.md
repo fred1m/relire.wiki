@@ -17,4 +17,4 @@ Bienvenue sur le wiki de `relire` !
 ## Glossaire
 
 * compétition vs coopération
-
+* épicène
