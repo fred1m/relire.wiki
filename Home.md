@@ -6,7 +6,7 @@ Bienvenue sur le wiki de `relire` !
 
 ## [[SI1]]
 
-## SISR12
+## [[SISR12]]
 
 ## SISR345
 
