@@ -15,3 +15,6 @@ Bienvenue sur le wiki de `relire` !
 * https://www.april.org/
 
 ## Glossaire
+
+* compétition vs coopération
+
